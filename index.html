@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080806" />
+    <meta name="description" content="月境建筑，专注建筑设计、城市更新与空间研究。" />
+    <title>月境建筑 | 建筑与城市设计</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="stage" id="stage">
+      <div class="image-stack" id="imageStack" aria-hidden="true"></div>
+      <div class="stage-grid" aria-hidden="true"></div>
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="返回首页">
+          <span class="brand-mark" aria-hidden="true">月</span>
+          <span class="brand-copy"><strong>月境建筑</strong><small>建筑与城市研究</small></span>
+        </a>
+        <div class="header-edition" aria-hidden="true"><span>作品选集</span><span>二〇二六</span></div>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="siteMenu">
+          <span class="menu-word">菜单</span><span class="menu-cross" aria-hidden="true"><i></i><i></i></span>
+        </button>
+      </header>
+      <main class="hero" aria-live="polite">
+        <aside class="counter" aria-label="项目进度">
+          <span class="counter-current" id="counterCurrent">01</span>
+          <span class="counter-line" aria-hidden="true"><i id="counterProgress"></i></span>
+          <span class="counter-total" id="counterTotal">10</span>
+        </aside>
+        <section class="hero-copy">
+          <p class="intro-label" id="introLabel"><span aria-hidden="true"></span>精选项目</p>
+          <h1 class="hero-title" id="heroTitle">城市医疗<br />综合体<br />更新计划</h1>
+          <button class="project-cta" id="skipButton" type="button"><span>浏览下一项目</span><i aria-hidden="true">↗</i></button>
+        </section>
+        <nav class="project-rail" id="projectRail" aria-label="项目列表"></nav>
+      </main>
+      <div class="scroll-cue" aria-hidden="true"><span>滚动浏览</span><i></i></div>
+      <div class="project-meta" id="projectMeta">
+        <span id="projectType">公共建筑</span><span class="meta-divider" aria-hidden="true"></span><span id="projectPlace">华东 / 医疗与城市界面</span>
+      </div>
+      <nav class="mobile-project-nav" id="mobileProjectNav" aria-label="移动端项目导航">
+        <button id="mobilePrev" type="button" aria-label="上一个项目">←</button>
+        <span id="mobileProjectTitle">城市医疗综合体</span>
+        <button id="mobileNext" type="button" aria-label="下一个项目">→</button>
+      </nav>
+    </div>
+    <nav class="site-menu" id="siteMenu" aria-label="主菜单" aria-hidden="true">
+      <div class="menu-grid" aria-hidden="true"></div>
+      <div class="menu-inner">
+        <a class="menu-logo" href="#"><span>月境</span><small>Architecture &amp; Urbanism</small></a>
+        <div class="menu-directory">
+          <p class="menu-kicker">导航 / Navigation</p>
+          <ul class="menu-list">
+            <li><a href="#"><strong>首页</strong><span>精选项目与近期动态</span><i>01</i></a></li>
+            <li><a href="#"><strong>事务所</strong><span>团队、方法与价值观</span><i>02</i></a></li>
+            <li><a href="#"><strong>项目</strong><span>已建成与正在进行</span><i>03</i></a></li>
+            <li><a href="#"><strong>观察</strong><span>空间、城市与研究记录</span><i>04</i></a></li>
+            <li><a href="#"><strong>联系</strong><span>上海、深圳、成都、杭州</span><i>05</i></a></li>
+          </ul>
+        </div>
+        <div class="menu-footer"><span>中国 / 东八区</span><a href="#">项目索引</a><a href="#">微信公众号</a><a href="#">小红书</a></div>
+      </div>
+    </nav>
+    <script src="./script.js"></script>
+  </body>
+</html>
